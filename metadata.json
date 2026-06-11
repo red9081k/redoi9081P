@@ -1,0 +1,6 @@
+{
+  "name": "Moroccan Perfumes Store",
+  "description": "An elegant, comprehensive e-commerce showcase for a Moroccan perfume boutique, featuring diverse perfume collections, interactive search, product details, customer reviews, custom WhatsApp order generation, and bilingual support (Arabic & English).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
